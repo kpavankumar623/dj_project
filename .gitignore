@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# Django stuff:
+# Ignore local settings, database file, and uploaded media
+local_settings.py
+db.sqlite3
+/media/
+/staticfiles/
+
+# Django static and compiled files
+static/
+media/
+
+# Logs
+*.log
+
+# Unit test / coverage
+.coverage
+.cache
+.pytest_cache/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Migrations compiled files
+**/migrations/*.pyc
+**/migrations/__pycache__/
